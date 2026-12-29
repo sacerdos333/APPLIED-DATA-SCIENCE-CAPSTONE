@@ -1,4 +1,11 @@
-# APPLIED-DATA-SCIENCE-CAPSTONE
+# Applied Data Science Capstone
+
+**Status:** In progress — data collection completed; data wrangling, analysis, visualization, modeling, and presentation phases remain.
+
+This repository documents my work on the IBM Applied Data Science Capstone, using SpaceX launch data to explore factors associated with first-stage landing success and reusability.
+
+> **Portfolio context:** This is a supporting analytics project that demonstrates Python, SQL, data collection, troubleshooting, and evidence-based communication. My primary cybersecurity portfolio is [Cybersecurity Journey](https://github.com/sacerdos333/cybersecurity-journey); my broader data-science coursework is documented in [Data Science Journey](https://github.com/sacerdos333/data-science-journey).
+
 ## Capstone Progress Log
 
 ### July 24, 2026 — Project Kickoff and Data Collection
